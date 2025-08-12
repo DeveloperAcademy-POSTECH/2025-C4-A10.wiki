@@ -7,6 +7,6 @@ Welcome to the 2025-C4-A10 wiki!
 
 |핵심기술|링크|
 |----|----------------------|
-|`#Navigation` `#SwiftUI`|[[Navigation Router 이용하기]]|
+|`#Navigation` `#SwiftUI`|[[Navigation Router 사용하기]]|
 |`#Kakao Auth` `#Firebase Auth` `#Email`|[[(Firebase, Kakao) Auth 회원 기능]]|
 <br>
