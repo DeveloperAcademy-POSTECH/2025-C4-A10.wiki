@@ -13,7 +13,7 @@
 ## 1. SPM으로 Kakao SDK 설치하기
 
 1. https://github.com/kakao/kakao-ios-sdk
-2. ## Common, Auth, User 모듈 선택하기
+2. Common, Auth, User 모듈 선택하기
 
 ## 2. 프로젝트 설정
 
